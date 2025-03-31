@@ -1,12 +1,12 @@
 # 📘 DriveDex's Manual
 
-- [🏠 Home](https://chatgpt.com/c/Home)
-- [📁 Installation](https://chatgpt.com/c/Installation)
-- [🎮 Getting Started](https://chatgpt.com/c/Getting-Started)
-- [⚙️ Advanced Features](https://chatgpt.com/c/Advanced-Features)
-- [❓ FAQ](https://chatgpt.com/c/FAQ)
-- [🐞 Bug Report Guide](https://chatgpt.com/c/Bug-Report-Guide)
-- [💡 Feature Request Guide](https://chatgpt.com/c/Feature-Request-Guide)
+- [🏠 Home](../wiki/Home)
+- [📁 Installation](../wiki/📁-Installation)
+- [🎮 Getting Started](../wiki/🎮-Getting-Started)
+- [⚙️ Advanced Features](../wiki/⚙️-Advanced-Feature)
+- [❓ FAQ](../wiki/❓-FAQ)
+- [🐞 Bug Report Guide](../wiki/🐞-Bug-Reporting-Guide)
+- [💡 Feature Request Guide](../wiki/💡-Feature-Request-Guide)
 
 ---
 
@@ -21,3 +21,21 @@
 
 - [Gumroad](https://your-gumroad-link.com/)
 - [Blender Market](https://your-blendermarket-link.com/)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
