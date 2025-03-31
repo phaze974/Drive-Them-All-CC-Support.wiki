@@ -1,5 +1,3 @@
-# ❓ FAQ – Drive Them All - CC
-
 Here are answers to the most frequently asked questions about the **Drive Them All – CC** addon.
 
 ---
