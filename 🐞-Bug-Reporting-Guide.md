@@ -1,5 +1,3 @@
-# 🐞 Bug Report Guide – Drive Them All - CC
-
 If you've encountered a bug or strange behavior while using **Drive Them All – CC**, here's how to properly report it so I can fix it as quickly as possible.
 
 ---
