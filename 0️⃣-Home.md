@@ -18,7 +18,7 @@ It turns drivers and properties into a playful experience with "Teams" of groupe
 1️⃣ [Installation](../wiki/1️⃣-Installation)  
 2️⃣ [Getting Started](../wiki/2️⃣-Getting-Started)  
 3️⃣ [Advanced Features](../wiki/3️⃣-Advanced-Features)  
-4️⃣ ❓ FAQ *(coming soon)*  
+4️⃣ [FAQ](../wiki/4️⃣-FAQ)  
 5️⃣ 🐞 Bug Reporting Guide *(coming soon)*
 
 ---
