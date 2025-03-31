@@ -19,7 +19,7 @@ It turns drivers and properties into a playful experience with "Teams" of groupe
 2️⃣ [Getting Started](../wiki/2️⃣-Getting-Started)  
 3️⃣ [Advanced Features](../wiki/3️⃣-Advanced-Features)  
 4️⃣ [FAQ](../wiki/4️⃣-FAQ)  
-5️⃣ 🐞 Bug Reporting Guide *(coming soon)*
+5️⃣ [Bug Reporting Guide](../wiki/5️⃣-Bug-Reporting-Guide)
 
 ---
 
