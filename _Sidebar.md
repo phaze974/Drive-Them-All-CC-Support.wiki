@@ -14,5 +14,10 @@
 
 - [🌐 GitHub Repository](https://github.com/Phaze974/Drive-Them-All-CC-Support)
 - [📝 Submit an Issue](https://github.com/Phaze974/Drive-Them-All-CC-Support/issues)
-- [💸 Choose your Version of DriveDex on Gumroad](https://your-gumroad-link.com/)
-- [💸 Choose your Version of DriveDex on Blender Market](https://your-blendermarket-link.com/)
+
+---
+
+## ⭐ Choose Your DriveDex Edition
+
+- [Gumroad](https://your-gumroad-link.com/)
+- [Blender Market](https://your-blendermarket-link.com/)
