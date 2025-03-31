@@ -2,8 +2,8 @@
 
 - [🏠 Home](../wiki/Home)
 - [📁 Installation](../wiki/📁-Installation)
-- [🎮 Getting Started](../wiki/🎮-Getting-Started)
-- [⚙️ Advanced Features](../wiki/⚙️-Advanced-Feature)
+- [🎮 Getting Started](../wiki/🎮-Getting‐Started)
+- [⚙️ Advanced Features](../wiki/⚙️-Advanced-Features)
 - [❓ FAQ](../wiki/❓-FAQ)
 - [🐞 Bug Report Guide](../wiki/🐞-Bug-Reporting-Guide)
 - [💡 Feature Request Guide](../wiki/💡-Feature-Request-Guide)
