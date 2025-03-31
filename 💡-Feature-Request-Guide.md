@@ -1,5 +1,3 @@
-# 💡 Feature Request Guide – Drive Them All - CC
-
 Got an idea to improve the addon? Awesome! 🧠✨
 Here's how to properly submit a feature request so it can be reviewed, considered, and possibly added in a future update.
 
