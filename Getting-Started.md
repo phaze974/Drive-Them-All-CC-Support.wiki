@@ -87,24 +87,6 @@ You can:
 
 ---
 
-## ✏️ Step Plus  – Renaming and Editing
-
-- Rename any **Team**, **Color**, or **Control** using the **Edit / Rename** (pencil icon) next to the remove button
-- For **Teams**, you can even assign a custom Badge (icon and color)!
-
-### ⚙️ Edit Control Settings
-
-For Controls only, you can access the **Edit Control** (gear icon) to adjust:
-
-- Type
-- Subtype
-- Default Value
-- Min / Max
-
-All editable anytime, even after creation!
-
----
-
 ## 🧠 Tips & Tricks
 
 - Create multiple Teams to keep your setup clean and organized
