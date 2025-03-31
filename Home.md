@@ -15,12 +15,12 @@ It turns drivers and properties into a playful experience with "Teams" of groupe
 
 ## 📑 Table of Contents
 
-1️⃣ [Installation](../wiki/1️⃣-Installation)  
-2️⃣ [Getting Started](../wiki/2️⃣-Getting-Started)  
-3️⃣ [Advanced Features](../wiki/3️⃣-Advanced-Features)  
-4️⃣ [FAQ](../wiki/4️⃣-FAQ)  
-5️⃣ [Bug Reporting Guide](../wiki/5️⃣-Bug-Reporting-Guide)
-6️⃣ [Feature Request Guide](../wiki/6️⃣-Feature-Request-Guide)
+[Installation](../wiki/📁-Installation)  
+[Getting Started](../wiki/🎮-Getting-Started)  
+[Advanced Features](../wiki/⚙️-Advanced-Features)  
+[FAQ](../wiki/❓-FAQ)  
+[Bug Reporting Guide](../wiki/🐞-Bug-Reporting-Guide)
+[Feature Request Guide](../wiki/💡-Feature-Request-Guide)
 
 ---
 
