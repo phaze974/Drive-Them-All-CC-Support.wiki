@@ -1,5 +1,3 @@
-# ⚙️ Advanced Features – Drive Them All - CC
-
 This section covers extra features and tools that go beyond the basics 🛠️ - including advanced operators and the More Features panel.  
 Use them to better organize, edit, and manage your DriveDex setup.
 
