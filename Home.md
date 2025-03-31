@@ -20,6 +20,7 @@ It turns drivers and properties into a playful experience with "Teams" of groupe
 3️⃣ [Advanced Features](../wiki/3️⃣-Advanced-Features)  
 4️⃣ [FAQ](../wiki/4️⃣-FAQ)  
 5️⃣ [Bug Reporting Guide](../wiki/5️⃣-Bug-Reporting-Guide)
+6️⃣ [Feature Request Guide](../wiki/6️⃣-Feature-Request-Guide)
 
 ---
 
