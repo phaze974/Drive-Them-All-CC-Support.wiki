@@ -1,18 +1,18 @@
-Welcome to the league of **Driver Trainers**! Ready to capture and drive your first properties?\
+Welcome to the league of **Driver Trainers**! Ready to capture and drive your first properties?  
 Here’s a quick guide to help you create your first **Team**, add **Colors** and **Controls**, and get familiar with the **DriveDex** system.
 
 ---
 
 ## 🧱 Step 1 – Create Your First Team
 
-A **Team** is a group that contains your **Controls** or **Colors**.\
+A **Team** is a group that contains your **Controls** or **Colors**.  
 You can create multiple Teams to organize your setups more efficiently.
 
 🧩 In any supported editor (3D Viewport, Shader Editor, etc.):
 
-- Press `N` to open the Sidebar
-- Go to the **DTA CC** tab
-- Click **🆕 Create a Team**
+- Press `N` to open the Sidebar  
+- Go to the **DTA CC** tab  
+- Click **🆕 Create a Team**  
 - Name your team (e.g. “Movement”, “Lighting”, “Scene Controls”)
 
 Your Team will appear instantly with options to add Colors and Controls.
@@ -24,33 +24,30 @@ Your Team will appear instantly with options to add Colors and Controls.
 Once your Team is created, you can add **Colors** and **Controls**.
 
 ### 🎨 Available Color type:
-
 - A unique, simple and intuitive **Color Picker**!
 
 📌 Just one step:
-
-- Click **➕ Add Color** in your Team panel\
+- Click **➕ Add Color** in your Team panel  
   → Your Color is ready — go play!
 
 ### 🎚️ Available Control types:
 
-- **Float** – e.g. 0.0 to 1.0\
+- **Float** – e.g. 0.0 to 1.0  
   ➤ Can drive any numeric property
 
-- **Integer** – whole numbers\
+- **Integer** – whole numbers  
   ➤ Can also drive any numeric property
 
-- **Vector** – XYZ coordinates\
+- **Vector** – XYZ coordinates  
   ➤ Specifically designed to drive Vector3 fields (X, Y, Z). Just “Catch This Wild Control” on any X, Y or Z value — all three channels will be linked in a single click!
 
-- **Boolean** – true/false toggle\
+- **Boolean** – true/false toggle  
   ➤ Can only drive properties of Boolean type
 
-To add a Control:
-
-- Click **➕ Add Control** in your Team panel
-- Choose the control type
-- You can also select its **Subtype**, define a **default value**, and set **min/max** ranges
+🧩 To add a Control:
+- Click **➕ Add Control** in your Team panel  
+- Choose the control type  
+- You can also select its **Subtype**, define a **default value**, and set **min/max** ranges  
 - Click **Validate** to create it
 
 Your Control will now appear, ready to be trained and drive your properties!
@@ -62,15 +59,13 @@ Your Control will now appear, ready to be trained and drive your properties!
 Once your Color or Control is created:
 
 🖱️ Hover over any property in Blender (e.g. a color or value in a material, the Transform panel of an object, or any Blender UI property)
-
 - Right-click → **Catch This Wild Color** or **Catch This Wild Control** will appear depending on the property
 
 ⚙️ Back in your Team panel:
-
 - Click **Apply Driver** next to the Color or Control you want to use
 
-✨ Congrats! You've successfully captured your first Wild Property.\
-Your Color or Control now drives the targeted value!\
+✨ Congrats! You've successfully captured your first Wild Property.  
+Your Color or Control now drives the targeted value!  
 You can, of course, drive multiple properties with the same source — they will all follow the value from your **DriveDex** (addon N-panel).
 
 ---
@@ -94,5 +89,7 @@ You can:
 
 ---
 
-Once you're comfortable, head over to the **Advanced Features** page to discover even more powerful tools and specific options!
-
+🎉 Ready to go deeper?
+👉 Jump to:
+- [[2️⃣ Real Use Case – Driving Colors](https://chatgpt.com/c/2%EF%B8%8F%E2%83%A3-Driving-Colors)](./2️⃣-Driving-Colors)  
+- [[3️⃣ Real Use Case – Driving Controls](https://chatgpt.com/c/3%EF%B8%8F%E2%83%A3-Driving-Controls)](./3️⃣-Driving-Controls)
