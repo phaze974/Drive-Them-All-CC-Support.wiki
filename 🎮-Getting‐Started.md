@@ -91,5 +91,5 @@ You can:
 
 🎉 Ready to go deeper?
 👉 Jump to:
-- [[🔵 Real Use Case – Driving Colors](https://chatgpt.com/c/2%EF%B8%8F%E2%83%A3-Driving-Colors)](./2️⃣-Driving-Colors)  
-- [[🔴 Real Use Case – Driving Controls](https://chatgpt.com/c/3%EF%B8%8F%E2%83%A3-Driving-Controls)](./3️⃣-Driving-Controls)
+- [🔵 Real Use Case – Driving Colors](https://chatgpt.com/c/2%EF%B8%8F%E2%83%A3-Driving-Colors)] 
+- [🔴 Real Use Case – Driving Controls](https://chatgpt.com/c/3%EF%B8%8F%E2%83%A3-Driving-Controls)]
