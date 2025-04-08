@@ -1,3 +1,5 @@
+### A Real Use Case Exemple
+
 ## 🧩 Typical Use Cases
 
 - Drive the Base Color of a material
