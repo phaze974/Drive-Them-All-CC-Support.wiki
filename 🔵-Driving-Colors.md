@@ -1,20 +1,33 @@
-### A Real Use Case Exemple
+## ❌ Common Problem
 
-## 🧩 Typical Use Cases
+You have multiple materials, but some of them need to share the **exact same color** in one or more slots.
 
-- Drive the Base Color of a material
-- Drive the Emission Color of a shader
-- Drive the Color of a light
-- Animate a driven Color over time
+Before: you had to **manually navigate** between all materials, tweak each color by hand, and hope to get it right. Long, tedious, and imprecise.
 
 ---
 
-## 🧪 Tutorial Example (coming next)
+## ✅ With DTA-Colors
 
-_Choose a color in your DriveDex Team_  
-_Catch a property (ex: Principled BSDF > Base Color)_  
-_Apply the Driver and see it live in action!_
+With **Drive Them All – Colors**, you can:
 
-This section will be expanded with a step-by-step visual walkthrough.
+- 🎨 Organize all your colors in the NPanel
+- 📝 Name, sort, and group them into Teams
+- 🎯 Drive multiple color properties from a **single control**
+- 🔁 Change a color **once** → update **everywhere instantly**
 
-➡️ Stay tuned for the full tutorial.
+Perfect for setting clean foundations from the start of your materials.
+
+> 🎬 *[GIF here – demo: multiple materials driven by one color]*
+
+You can also link colors **along the way**, when needed.
+Manage everything in **one place** (like the 3D Viewport or Shader Editor), and see **all results live**, without jumping between objects or nodes.
+
+---
+
+## 💡 Bonus Tip
+
+When creating a new material, you can link the **Viewport Display Color** to your **Base Color**.
+Your object will be **visually updated in real time** whenever you adjust your main color!
+
+> 🎬 *[GIF here – syncing Viewport Color with Base Color]*
+
