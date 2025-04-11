@@ -14,7 +14,6 @@
 
 ## 📌 Resources
 
-- [🌐 GitHub Repository](https://github.com/Phaze974/Drive-Them-All-CC-Support)
 - [📝 Submit an Issue](https://github.com/Phaze974/Drive-Them-All-CC-Support/issues)
 
 ---
