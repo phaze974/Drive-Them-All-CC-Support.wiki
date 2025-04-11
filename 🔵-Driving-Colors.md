@@ -29,7 +29,7 @@ Manage everything in **one place** (like the 3D Viewport or Shader Editor), and 
 When creating a new material, you can link the **Viewport Display Color** to your **Base Color**.
 Your object will be **visually updated in real time** whenever you adjust your main color!
 
-![Drive Main Color & Viewport](![Image](https://github.com/user-attachments/assets/1f24cf95-8ae1-4adc-b41a-3b3cba57ea09))
+(https://github.com/user-attachments/assets/1f24cf95-8ae1-4adc-b41a-3b3cba57ea09)
 
 A cause de ton setup du material backgroud, il n'est plus possible d'avoir accès directement à la couleur de les settings, il faut donc aller dans shader et switché objet >to> World, faire tes modifs puis revenir a Objet.. etc
 grace a un driver color tu peu directement avoir accès a la couleur background dans ton drivedex!
