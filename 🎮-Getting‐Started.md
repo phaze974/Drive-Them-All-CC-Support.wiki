@@ -30,7 +30,7 @@ Once your Team is created, you can add **Colors** and **Controls**.
 - Click **➕ Add Color** in your Team panel  
   → Your Color is ready — go play!
 
-### 🎚️ Available Control types:
+### 🎮 Available Control types:
 
 - **Float** – e.g. 0.0 to 1.0  
   ➤ Can drive any numeric property
