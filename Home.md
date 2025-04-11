@@ -16,7 +16,9 @@ It turns drivers and properties into a playful experience with "Teams" of groupe
 ## 📑 Table of Contents
 
 📁 [Installation](../wiki/📁-Installation)  
-🎮 [Getting Started](../wiki/🎮-Getting‐Started)  
+🎮 [Getting Started](../wiki/🎮-Getting‐Started)
+🔵 [Real Use Case - Driving Colors](../wiki/🔵-Driving-Colors)
+🔴 [Real Use Case - Driving Controls](../wiki/🔴-Driving-Controls)  
 ⚙️ [Advanced Features](../wiki/⚙️-Advanced-Features)  
 ❓ [FAQ](../wiki/❓-FAQ)  
 🐞 [Bug Reporting Guide](../wiki/🐞-Bug-Reporting-Guide)  
