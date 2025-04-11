@@ -36,3 +36,6 @@ grace a un driver color tu peu directement avoir accès a la couleur background 
 
 > 🎬 *[GIF here – syncing Viewport Color with Base Color]*
 
+Easy color change pour les ramps, encore mieux lorsqu'il sont dans des groups (plus difficile/plus long d'accès)
+
+> 🎬 *[GIF here – syncing Viewport Color with Base Color]*
