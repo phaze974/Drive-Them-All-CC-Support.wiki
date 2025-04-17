@@ -31,8 +31,8 @@ Your object will be **visually updated in real time** whenever you adjust your m
 
 ![Driver Main Color & Viewport Color](https://github.com/user-attachments/assets/638ab937-c681-4d57-b3be-13a1e665845a)
 
-A cause de ton setup du material backgroud, il n'est plus possible d'avoir accès directement à la couleur de les settings, il faut donc aller dans shader et switché objet >to> World, faire tes modifs puis revenir a Objet.. etc
-grace a un driver color tu peu directement avoir accès a la couleur background dans ton drivedex!
+A cause de ton setup du material backgroud, il n'est plus possible d'avoir accès directement à la couleur des settings, il faut donc aller dans shader et switché objet >to> World, faire tes modifs puis revenir a Objet.. etc
+grace a un driver color tu peux directement avoir accès a la couleur background dans ton drivedex!
 
 > 🎬 *[GIF here – syncing Viewport Color with Base Color]*
 
