@@ -8,7 +8,7 @@ Please check the following before submitting:
 
 - ✅ You are using a **compatible version of Blender** (3.6 or newer)
 - ✅ You have installed the **latest version** of the addon
-- ✅ You have read the [[FAQ](https://chatgpt.com/wiki/4%EF%B8%8F%E2%83%A3-FAQ)](../wiki/4️⃣-FAQ) to make sure it's not a known behavior
+- ✅ You have read the [❓ FAQ](../wiki/❓-FAQ) to make sure it's not a known behavior
 
 If the issue still happens, continue below.
 
