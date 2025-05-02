@@ -47,7 +47,7 @@ If you have a visual idea, even a quick drawing or screenshot edit helps!
 
 ## 🚀 Where to Submit
 
-Go to the [[Issues tab](https://github.com/Phaze974/Drive-Them-All-CC-Support/issues), click **“New Issue”**, then select the template `💡 Feature Request`.
+Go to the [Issues tab](https://github.com/Phaze974/Drive-Them-All-CC-Support/issues), click **“New Issue”**, then select the template `💡 Feature Request`.
 
 Paste your idea and fill in the details above — and that’s it!
 
