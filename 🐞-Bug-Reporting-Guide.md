@@ -72,7 +72,7 @@ This is extremely helpful for identifying the exact cause of the issue and speed
 
 ## 🚀 Where to Report
 
-Please submit your bug report on the official [[Issues Tab](https://github.com/Phaze974/Drive-Them-All-CC-Support/issues)
+Please submit your bug report on the official [Issues Tab](https://github.com/Phaze974/Drive-Them-All-CC-Support/issues)
 
 Click on **“New Issue”**, choose the template `🐞 Bug Report`, and paste all your info.
 
