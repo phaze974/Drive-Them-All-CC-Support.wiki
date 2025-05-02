@@ -10,7 +10,7 @@ Please ask yourself the following:
 - Is this idea **related to the purpose** of the addon (controlling values, drivers, UI, etc.)?
 - Does it solve a real problem or **add useful functionality**?
 - Is it something that fits the theme and philosophy of the addon?
-- Has this idea already been suggested in the [Issues Tab](https://github.com/Phaze974/Drive-Them-All-CC-Support/issues)?
+- Has this idea ever been suggested in the [Issues Tab](https://github.com/Phaze974/Drive-Them-All-CC-Support/issues)?
 
 If the answer is YES — go ahead!
 
