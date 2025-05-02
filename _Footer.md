@@ -5,4 +5,4 @@
 🗣️ *It's dangerous out there!*  
 Choose your **DriveDex Color**, **DriveDex Control**, or the **Special Edition DriveDex CC** to truly *Gotta Drive Them All*.
 
-💸 **Choose your DriveDex:** [Gumroad](#) | [Blender Market](#)
+💸 **Choose your DriveDex:** [Gumroad](https://phaze974.gumroad.com/) | [SuperHive Market - Not Yet](#)
