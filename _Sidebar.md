@@ -20,23 +20,5 @@
 
 ## ⭐ Choose Your DriveDex Edition
 
-- [Gumroad](https://your-gumroad-link.com/)
-- [Blender Market](https://your-blendermarket-link.com/)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [Gumroad](https://phaze974.gumroad.com/l/dta-cc)
+- [SuperHive Market - Not Yet](#)
