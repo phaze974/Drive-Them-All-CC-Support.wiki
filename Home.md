@@ -1,4 +1,4 @@
-# 📚 DriveDex's Manual
+# 📚 DriveDex's Manual - DTA-CC
 
 Welcome to the official Wiki for **Drive Them All - CC**! 🎮🎨  
 Here you'll find helpful information to get started, understand the addon features, and get the most out of your creative workflow.
