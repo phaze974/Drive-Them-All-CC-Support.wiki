@@ -35,4 +35,4 @@ If you have questions or requests, feel free to use the [Issues tab](https://git
 
 Thanks for using **Drive Them All - CC**!
 
-🗣️ *"You gotta drive them all!"* 🐉✨
+🗣️ *"Gotta drive'em all!"* ✨✨
