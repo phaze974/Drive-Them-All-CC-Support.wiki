@@ -81,3 +81,11 @@ Click on **“New Issue”**, choose the template `🐞 Bug Report`, and paste a
 Thank you for helping make **Drive Them All – CC** even better!
 
 🛠️ I’ll do my best to fix the problem as soon as possible.
+
+---
+
+💡 **Got ideas to make the addon even better?**  
+Noticed something that could be improved, simplified, or reimagined?  
+I’d love to hear your feedback, suggestions, and constructive criticism — they help shape future updates!
+
+👉 [💡 Submit a Feature Request](../wiki/💡-Feature-Request-Guide)
