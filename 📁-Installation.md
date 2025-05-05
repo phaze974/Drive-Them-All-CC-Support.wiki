@@ -71,4 +71,4 @@ If issues persist, open a [Bug Report](https://github.com/Phaze974/Drive-Them-Al
 
 ---
 
-Ready to drive? Let’s go set up your first Team! ➡️ [🎮 Getting Started](../wiki/🎮-Getting‐Started)
+Ready to drive? Let’s go set up your first Team! ➡️ 🎮 [Getting Started](../wiki/🎮-Getting‐Started)
