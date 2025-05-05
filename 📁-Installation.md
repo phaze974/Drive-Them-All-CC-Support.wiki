@@ -1,4 +1,4 @@
-Welcome to the installation guide for **Drive Them All - CC**! 🎮✨
+Welcome to the installation guide for **Drive Them All - CC**!
 Follow these steps to install the addon and begin driving your custom properties and colors in Blender.
 
 ---
@@ -67,8 +67,8 @@ Once installed and enabled, you'll find **Drive Them All - CC** in these editors
 - If an older version exists, remove it before installing a new one
 - Blender must be **restarted** after first installation in some rare cases
 
-If issues persist, open a [[Bug Report](https://github.com/Phaze974/Drive-Them-All-CC-Support/issues)](https://github.com/Phaze974/Drive-Them-All-CC-Support/issues)
+If issues persist, open a [Bug Report](https://github.com/Phaze974/Drive-Them-All-CC-Support/issues)
 
 ---
 
-Ready to drive? Let’s go set up your first Team! ➡️ (see: Getting Started)
+Ready to drive? Let’s go set up your first Team! ➡️ [🎮 Getting Started](../wiki/🎮-Getting‐Started)
