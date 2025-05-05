@@ -31,11 +31,22 @@ Your object will be **visually updated in real time** whenever you adjust your m
 
 ![Driver Main Color & Viewport Color](https://github.com/user-attachments/assets/638ab937-c681-4d57-b3be-13a1e665845a)
 
-A cause de ton setup du material backgroud, il n'est plus possible d'avoir accès directement à la couleur des settings, il faut donc aller dans shader et switché objet >to> World, faire tes modifs puis revenir a Objet.. etc
-grace a un driver color tu peux directement avoir accès a la couleur background dans ton drivedex!
+Because of Blender’s material setup, accessing the **World Background Color** directly isn’t always simple.  
+You often need to switch from **Object** view to **World** in the Shader Editor, make your changes, then switch back... again and again.
 
-> 🎬 *[GIF here – syncing Viewport Color with Base Color]*
+With a **DTA Color Driver**, you can **link the background color once** — and control it directly from your **DriveDex**, without switching contexts!
 
-Easy color change pour les ramps, encore mieux lorsqu'il sont dans des groups (plus difficile/plus long d'accès)
+> 🎬 *[GIF here – controlling World Background from DriveDex]*
 
-> 🎬 *[GIF here – syncing Viewport Color with Base Color]*
+---
+
+🎨 **Ramp color changes made easy!**  
+Color Ramps hidden in node groups can be a pain to reach.  
+Link their color fields to a DTA Color and tweak everything in one place — fast and centralized.
+
+> 🎬 *[GIF here – driving ramp color inside a group]*
+
+---
+
+Ready to go further? Let’s drive some Controls!  
+➡️ 🔴 Real Use Case – [Driving Controls](../wiki/🔴-Driving-Controls)
