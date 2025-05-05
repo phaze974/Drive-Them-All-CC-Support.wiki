@@ -1,16 +1,16 @@
-# Installation guide for **Drive Them All - CC**!  
+# Installation guide for **Drive Them All - CC**! 🎮 🎨
 Follow these steps to install the addon and begin driving your custom properties and colors in Blender.
 
 ---
 
-## Requirements
+## ✅ Requirements
 
 - Blender **3.6 or higher** (tested on 3.6)
 - A basic understanding of how to install addons in Blender (don’t worry, we’ll go through it step by step!)
 
 ---
 
-## Installation Steps
+## 📦 Installation Steps
 
 ### For Blender 3.6 and older:
 
@@ -50,7 +50,7 @@ Follow these steps to install the addon and begin driving your custom properties
 
 ---
 
-## Where to Find It in Blender
+## 📍 Where to Find It in Blender
 
 Once installed and enabled, you'll find **Drive Them All - CC** in these editors:
 
@@ -61,7 +61,7 @@ Once installed and enabled, you'll find **Drive Them All - CC** in these editors
 
 ---
 
-## Trouble Installing?
+## ❓ Trouble Installing?
 
 - Make sure you **do not unzip** the addon — install the `.zip` directly
 - If an older version exists, remove it before installing a new one
