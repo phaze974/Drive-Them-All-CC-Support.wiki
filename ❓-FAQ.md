@@ -131,4 +131,5 @@ Yes. In the **More Features** panel, click **Reset All** to delete all Teams, Co
 
 ---
 
-Still have questions? You can always add them here or contact me via the [Issues tab](https://github.com/Phaze974/Drive-Them-All-CC-Support/issues).
+Still have questions? You can always contact me via the [Issues tab](https://github.com/Phaze974/Drive-Them-All-CC-Support/issues).
+Dont' know how to use it ? ➡️ [🐞 Bug Report Guide](../wiki/🐞-Bug-Reporting-Guide)
