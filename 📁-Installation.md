@@ -1,4 +1,4 @@
-Welcome to the installation guide for **Drive Them All - CC**!
+# Welcome to the installation guide for **Drive Them All - CC**!  
 Follow these steps to install the addon and begin driving your custom properties and colors in Blender.
 
 ---
