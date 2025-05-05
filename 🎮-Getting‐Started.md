@@ -1,4 +1,5 @@
-Welcome to the league of **Driver Masters**! Ready to capture and drive your first properties?  
+# Welcome to the league of **Driver Masters**! 
+Ready to capture and drive your first properties?  
 Here’s a quick guide to help you create your first **Team**, add **Colors** and **Controls**, and get familiar with the **DriveDex** system.
 
 ---
