@@ -88,4 +88,4 @@ Thank you for helping make **Drive Them All – CC** even better!
 Noticed something that could be improved, simplified, or reimagined?  
 I’d love to hear your feedback, suggestions, and constructive criticism — they help shape future updates!
 
-👉 [💡 Submit a Feature Request](../wiki/💡-Feature-Request-Guide)
+➡️ [💡 Submit a Feature Request](../wiki/💡-Feature-Request-Guide)
