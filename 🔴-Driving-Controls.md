@@ -1,3 +1,24 @@
+## ❌ Common Problem
+
+You often need to animate or control multiple properties across different objects or rigs —  
+like buttons, bones, transforms, or modifiers — but managing them one by one becomes messy and inefficient.
+
+Before: you had to create custom properties manually, dig through modifiers, or duplicate keyframes everywhere.  
+It was hard to keep everything synced or tweak values quickly.
+
+---
+
+## ✅ With DTA-Controls
+
+With **Drive Them All – Controls**, you can:
+
+- 🎮 Create custom Controls (float, int, vector, boolean) right in the NPanel  
+- 🧩 Organize them into Teams and label them clearly  
+- 🔗 Link one Control to **multiple properties** across your scene  
+- ⚡ Animate or update values from a single, centralized place
+
+It’s the fastest way to keep your setups clean, synced, and easy to tweak — no more keyframe chaos!
+
 Welcome to this complete example where a single project showcases multiple ways to use **Controls** from the DriveDex to drive different elements in Blender.
 
 ---
