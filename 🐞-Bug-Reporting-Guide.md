@@ -90,4 +90,4 @@ I’d love to hear your feedback, suggestions, and constructive criticism — th
 
 ➡️ [💡 Submit a Feature Request](../wiki/💡-Feature-Request-Guide)
 
-Or discute about it first ➡️ [💬 Suggestions & Ideas](../discussions/categories/suggestions-ideas)
+Or discute about it first ➡️ [💡 Suggestions & Ideas](../discussions/categories/suggestions-ideas)
