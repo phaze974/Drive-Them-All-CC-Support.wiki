@@ -29,7 +29,7 @@ It’s the fastest way to keep your setups clean, synced, and easy to tweak — 
 
 The main object, a DriveDex, is **parented to an Empty**. Only the **location axes** are driven, and it acts as the base for driving the entire animation.\
 
-![DTA-CC_Tips_GitHub_Loc-Z](https://github.com/user-attachments/assets/bc4e2202-e906-44f6-98dc-ba238ccb1504)
+https://github.com/user-attachments/assets/7d623d0c-2501-4f0d-ab38-e9656d9ab7bf
 
 ---
 
@@ -44,7 +44,8 @@ https://github.com/user-attachments/assets/a567ee4d-5b04-439a-9d7b-9524857b330e
 ## 🧩 Flap (hinge) animation
 
 A flap opens using a single **Bone** animated with a **rotation** on one axis. Perfect for mechanical or UI-like behavior.\
-🎬 *[GIF – Flap opening via bone rotation]*
+
+https://github.com/user-attachments/assets/4ef3dc9e-26d5-4f81-a2f7-0e5a405feff8
 
 ---
 
@@ -52,8 +53,9 @@ A flap opens using a single **Bone** animated with a **rotation** on one axis. P
 
 A **progress bar** is created using an **Array modifier**. Since an Array can't show 0 instances, a **Shape Key** reveals the first element from 0 → 1, and the Array continues from there.
 
-This setup is driven by an **Integer Control**, limited between `0` and `7`.\
-🎬 *[GIF – Shape Key + Array driven by Integer]*
+This setup is driven by an **Integer Control**, limited between `0` and `10`.\
+
+https://github.com/user-attachments/assets/cedc8c2d-0207-4bd6-a5f1-0c9e4bf04894
 
 ---
 
