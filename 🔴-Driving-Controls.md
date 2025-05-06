@@ -25,7 +25,7 @@ It’s the fastest way to keep your setups clean, synced, and easy to tweak — 
 
 ---
 
-## 🎛️ DriveDex as the animation hub
+### DriveDex as the animation hub
 
 The main object, a DriveDex, is **parented to an Empty**. Only the **location axes** are driven, and it acts as the base for driving the entire animation.\
 
@@ -33,7 +33,7 @@ https://github.com/user-attachments/assets/7d623d0c-2501-4f0d-ab38-e9656d9ab7bf
 
 ---
 
-## 🔘 Simulated button presses
+### Simulated button presses
 
 The DriveDex includes multiple **buttons**, each driven on the **Y axis** to simulate a press animation.\
 
@@ -41,7 +41,7 @@ https://github.com/user-attachments/assets/a567ee4d-5b04-439a-9d7b-9524857b330e
 
 ---
 
-## 🧩 Flap (hinge) animation
+### Flap (hinge) animation
 
 A flap opens using a single **Bone** animated with a **rotation** on one axis. Perfect for mechanical or UI-like behavior.\
 
@@ -49,7 +49,7 @@ https://github.com/user-attachments/assets/4ef3dc9e-26d5-4f81-a2f7-0e5a405feff8
 
 ---
 
-## 📊 Progress bar with Array modifier
+### Progress bar with Array modifier
 
 A **progress bar** is created using an **Array modifier**. Since an Array can't show 0 instances, a **Shape Key** reveals the first element from 0 → 1, and the Array continues from there.
 
@@ -59,14 +59,14 @@ https://github.com/user-attachments/assets/cedc8c2d-0207-4bd6-a5f1-0c9e4bf04894
 
 ---
 
-## 💡 Controlling material properties
+### Controlling material properties
 
 You can also control **material settings**. For example, the **Glow** of an **Emission shader** is linked to a Control.\
 🎬 *[GIF – Emission intensity controlled by a slider]*
 
 ---
 
-## 📦 All controls, one place
+### All controls, one place
 
 All these Controls are driving **different objects**, yet everything is accessible from **one place** — the DriveDex panel.
 
