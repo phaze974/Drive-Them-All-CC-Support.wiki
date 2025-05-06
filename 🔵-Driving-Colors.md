@@ -17,7 +17,9 @@ With **Drive Them All – Colors**, you can:
 
 Perfect for setting clean foundations from the start of your materials.
 
-> 🎬 *[GIF coming soon]*
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/4ecb6951-c04b-4a56-bd1b-6cc07024e711" alt="DTA-COLORS UI">
+</div>
 
 You can also link colors **along the way**, when needed.
 Manage everything in **one place** (like the 3D Viewport or Shader Editor), and see **all results live**, without jumping between objects or nodes.
