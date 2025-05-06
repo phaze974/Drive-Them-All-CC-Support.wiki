@@ -28,13 +28,15 @@ It’s the fastest way to keep your setups clean, synced, and easy to tweak — 
 ## 🎛️ DriveDex as the animation hub
 
 The main object, a DriveDex, is **parented to an Empty**. Only the **location axes** are driven, and it acts as the base for driving the entire animation.\
-🎬 *[GIF – DriveDex movement driven by axis controls]*
+
+![DTA-CC_Tips_GitHub_Loc-Z](https://github.com/user-attachments/assets/bc4e2202-e906-44f6-98dc-ba238ccb1504)
 
 ---
 
 ## 🔘 Simulated button presses
 
 The DriveDex includes multiple **buttons**, each driven on the **Y axis** to simulate a press animation.\
+
 🎬 *[GIF – Button press using Y axis]*
 
 ---
