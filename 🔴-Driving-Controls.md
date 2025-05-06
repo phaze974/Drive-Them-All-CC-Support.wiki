@@ -23,8 +23,6 @@ It’s the fastest way to keep your setups clean, synced, and easy to tweak — 
   <img src="https://github.com/user-attachments/assets/71fe4d08-dd59-4adc-b4fb-6c30fbad3f31" alt="DTA-CONTROLS UI">
 </div>
 
-![DTA-CONTROLS_UI](https://github.com/user-attachments/assets/71fe4d08-dd59-4adc-b4fb-6c30fbad3f31)
-
 ---
 
 ## 🎛️ DriveDex as the animation hub
