@@ -5,7 +5,7 @@
 - [🎮 Getting Started](../wiki/🎮-Getting‐Started)
 - [🔵 Real Use Case - Driving Colors](../wiki/🔵-Driving-Colors)
 - [🔴 Real Use Case - Driving Controls](../wiki/🔴-Driving-Controls)
-- [🟡 Real Use Case - Driving Colors & Controls](../wiki/🟡 Driving-Colors-&-Control)
+- [🟡 Real Use Case - Driving Colors & Controls](../wiki/🟡-Driving-Colors-&-Control)
 - [⚙️ Advanced Features](../wiki/⚙️-Advanced-Features)
 - [❓ FAQ](../wiki/❓-FAQ)
 - [🐞 Bug Report Guide](../wiki/🐞-Bug-Reporting-Guide)
