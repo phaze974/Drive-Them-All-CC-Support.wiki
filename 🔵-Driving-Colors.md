@@ -31,14 +31,14 @@ Manage everything in **one place** (like the 3D Viewport or Shader Editor), and 
 When creating a new material, you can link the **Viewport Display Color** to your **Base Color**.
 Your object will be **visually updated in real time** whenever you adjust your main color!
 
-![DTA-CC_Tips_GitHub_Link-Viewport-Colors](https://github.com/user-attachments/assets/76b70051-e8bc-4d79-a53e-524c4382cb44)
+https://github.com/user-attachments/assets/a252e2dc-3f38-44a2-8c90-4e55d867b937
 
 Because of Blender’s material setup, accessing the **World Background Color** directly isn’t always simple.  
 You often need to switch from **Object** view to **World** in the Shader Editor, make your changes, then switch back... again and again.
 
 With a **DTA Color Driver**, you can **link the background color once** — and control it directly from your **DriveDex**, without switching contexts!
 
-![DTA-CC_Tips_GitHub_Background-color](https://github.com/user-attachments/assets/64c7b06d-393c-497a-a7b7-ba3c924dc6d2)
+https://github.com/user-attachments/assets/b7141113-9cda-429b-8e67-f3635dd421a2
 
 ---
 
@@ -46,7 +46,7 @@ With a **DTA Color Driver**, you can **link the background color once** — and 
 Color Ramps hidden in node groups can be a pain to reach.  
 Link their color fields to a DTA Color and tweak everything in one place — fast and centralized.
 
-![DTA-CC_Tips_GitHub_Ramp-Colors](https://github.com/user-attachments/assets/a371f686-cdb5-44b0-920d-2e45587f9ab7)
+https://github.com/user-attachments/assets/d4111735-258f-43c0-b5a4-c7bd6f1280ca
 
 ---
 
