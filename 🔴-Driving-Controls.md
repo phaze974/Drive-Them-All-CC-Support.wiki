@@ -37,7 +37,7 @@ The main object, a DriveDex, is **parented to an Empty**. Only the **location ax
 
 The DriveDex includes multiple **buttons**, each driven on the **Y axis** to simulate a press animation.\
 
-🎬 *[GIF – Button press using Y axis]*
+https://github.com/user-attachments/assets/a567ee4d-5b04-439a-9d7b-9524857b330e
 
 ---
 
