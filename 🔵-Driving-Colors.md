@@ -28,6 +28,7 @@ Manage everything in **one place** (like the 3D Viewport or Shader Editor), and 
 
 ## 💡 Bonus Tip
 
+# Sync Viewport & Shader Color
 When creating a new material, you can link the **Viewport Display Color** to your **Base Color**.
 Your object will be **visually updated in real time** whenever you adjust your main color!
 
@@ -35,6 +36,7 @@ https://github.com/user-attachments/assets/a252e2dc-3f38-44a2-8c90-4e55d867b937
 
 ---
 
+# Control World Background Easily
 Because of Blender’s material setup, accessing the **World Background Color** directly isn’t always simple.  
 You often need to switch from **Object** view to **World** in the Shader Editor, make your changes, then switch back... again and again.
 
@@ -44,7 +46,7 @@ https://github.com/user-attachments/assets/b7141113-9cda-429b-8e67-f3635dd421a2
 
 ---
 
-🎨 **Ramp color changes made easy!**  
+# **Ramp color changes made easy!**  
 Color Ramps hidden in node groups can be a pain to reach.  
 Link their color fields to a DTA Color and tweak everything in one place — fast and centralized.
 
