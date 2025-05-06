@@ -20,8 +20,10 @@ With **Drive Them All – Controls**, you can:
 It’s the fastest way to keep your setups clean, synced, and easy to tweak — no more keyframe chaos!
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/a025eb8e-af95-4827-add2-3767ef4bafb" alt="DTA-CONTROLS UI">
+  <img src="https://github.com/user-attachments/assets/71fe4d08-dd59-4adc-b4fb-6c30fbad3f31" alt="DTA-CONTROLS UI">
 </div>
+
+![DTA-CONTROLS_UI](https://github.com/user-attachments/assets/71fe4d08-dd59-4adc-b4fb-6c30fbad3f31)
 
 ---
 
