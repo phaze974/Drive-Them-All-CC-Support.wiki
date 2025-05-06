@@ -33,6 +33,8 @@ Your object will be **visually updated in real time** whenever you adjust your m
 
 https://github.com/user-attachments/assets/a252e2dc-3f38-44a2-8c90-4e55d867b937
 
+---
+
 Because of Blender’s material setup, accessing the **World Background Color** directly isn’t always simple.  
 You often need to switch from **Object** view to **World** in the Shader Editor, make your changes, then switch back... again and again.
 
