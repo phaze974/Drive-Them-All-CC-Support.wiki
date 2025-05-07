@@ -18,6 +18,10 @@ With **Drive Them All – CC**, you can:
 
 It’s the perfect combo for creating modular, flexible setups — without jumping around Blender’s interface.
 
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/ce7b0880-92b4-419e-9ac4-7a9f1ee6d32c" alt="DTA-CONTROLS UI">
+</div>
+
 ---
 
 ## 🎛️ Unified Shader Control: Ramp + Background
