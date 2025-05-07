@@ -65,7 +65,8 @@ You can also control **material settings**. For example, the **Glow** of an **Em
 
 https://github.com/user-attachments/assets/770a49fe-706e-443c-b30c-8cd885916ceb
 
-🎟️ Control Shader Effects (Aging, Damage, etc.)
+### Control Shader Effects (Aging, Damage, etc.)
+
 You can drive specific shader values like RIP, controlling the aging or tearing effect of a sticker material — all from a single Control.
 
 https://github.com/user-attachments/assets/c42a06dd-973e-4d51-8fb1-197bb4385cbb
