@@ -56,13 +56,6 @@ Build smarter, animate faster, and stay organized — especially in complex proj
 - 🌈 Mix Controls and Colors in a single Team for quick access  
 - 🧪 Use ramps + control values to dynamically change procedural materials  
 - 🔁 Use one Color to drive several **NodeGroups** across multiple materials  
-- 💡 Float Controls can animate both numeric sliders and color stops
-
-🎬 *[GIF – Combined team driving shader effects]*
-
-🧠 *Not a Geometry Nodes expert? No worries — but with DriveDex, even complex node setups become easier to control.*
-
-🎬 *[GIF – GeoNodes driven by Controls and Colors]*
 
 ---
 
