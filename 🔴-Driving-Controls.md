@@ -62,7 +62,13 @@ https://github.com/user-attachments/assets/cedc8c2d-0207-4bd6-a5f1-0c9e4bf04894
 ### Controlling material properties
 
 You can also control **material settings**. For example, the **Glow** of an **Emission shader** is linked to a Control.\
-🎬 *[GIF – Emission intensity controlled by a slider]*
+
+https://github.com/user-attachments/assets/770a49fe-706e-443c-b30c-8cd885916ceb
+
+🎟️ Control Shader Effects (Aging, Damage, etc.)
+You can drive specific shader values like RIP, controlling the aging or tearing effect of a sticker material — all from a single Control.
+
+https://github.com/user-attachments/assets/c42a06dd-973e-4d51-8fb1-197bb4385cbb
 
 ---
 
@@ -87,9 +93,6 @@ This example is just here to give you some ideas — the rest is up to your imag
 
 
 - 🧠 \*I'm not an expert in Geometry Nodes, but I truly believe you can create amazing things with it using DriveDex Controls!\* &#x20;
-
-  🎬 \*[GIF – Custom GN setup driven by Control]\*
-
 
 
 ---
