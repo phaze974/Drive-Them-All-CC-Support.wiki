@@ -10,7 +10,7 @@
 - [❓ FAQ](../wiki/❓-FAQ)
 - [🐞 Bug Report Guide](../wiki/🐞-Bug-Reporting-Guide)
 - [💡 Feature Request Guide](../wiki/💡-Feature-Request-Guide)
-- [📦 Changes and Updates DTA-CC](../wiki/📦-Changes-and-Updates-DTA--CC
+- [📦 Changes and Updates DTA-CC](../wiki/📦-Changes-and-Updates-DTA-CC)
 
 ---
 
