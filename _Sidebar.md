@@ -22,4 +22,4 @@
 ## ⭐ Choose Your DriveDex Edition
 
 - [Gumroad](https://phaze974.gumroad.com/l/dta-cc)
-- [SuperHive Market - Not Yet](#)
+- [SuperHive Market](https://superhivemarket.com/creators/phaze974)
