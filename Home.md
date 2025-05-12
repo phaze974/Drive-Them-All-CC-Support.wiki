@@ -23,7 +23,7 @@ It turns drivers and properties into a playful experience with "Teams" of groupe
 ⚙️ [Advanced Features](../wiki/⚙️-Advanced-Features)  
 ❓ [FAQ](../wiki/❓-FAQ)  
 🐞 [Bug Reporting Guide](../wiki/🐞-Bug-Reporting-Guide)  
-💡 [Feature Request Guide](../wiki/💡-Feature-Request-Guide)
+💡 [Feature Request Guide](../wiki/💡-Feature-Request-Guide)  
 [📦 Changes and Updates DTA-CC](../wiki/📦-Changes-and-Updates-DTA-CC)
 
 ---
