@@ -100,4 +100,4 @@ This example is just here to give you some ideas — the rest is up to your imag
 
 🚀 Discover how combining Colors & Controls can supercharge your entire setup.
 Explore advanced tricks and creative use cases in our next case study:
-👉 [🟡 Real Use Case - Driving Colors & Controls](../wiki/🟡-Driving-Colors-&-Control)
+👉 🟡 Real Use Case - [Driving Colors & Controls](../wiki/🟡-Driving-Colors-&-Control)
