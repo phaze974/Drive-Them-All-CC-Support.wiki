@@ -63,12 +63,11 @@ Build smarter, animate faster, and stay organized — especially in complex proj
 
 ---
 
-I can’t wait to see what **you’ll build** with **Drive Them All – CC**!  
-Feel free to share your own tips, setups, and workflows:  
-➡️ [📣 Community Tips & Projects](https://github.com/Phaze974/Drive-Them-All-CC-Support/discussions)
+I can’t wait to see what **you will build** with Drive Them All – CC!\
+Feel free to **share your ideas and setups** — [📣 Community Tips & Projet](https://github.com/Phaze974/Drive-Them-All-CC-Support/issues) “”
 
 ---
 
-Looking to unlock full control of the DriveDex UI and layout?  
-Let’s head into:  
+Want more power and flexibility?  
+Let’s dive into advanced tools like editing, cleanup, layout tweaks, and more:  
 ➡️ [⚙️ Advanced Features](../wiki/⚙️-Advanced-Features)
