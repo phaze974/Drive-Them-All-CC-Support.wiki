@@ -43,3 +43,8 @@ This page lists all the changes, fixes, and new features added to each version o
 ---
 
 ## 🟡 Coming Soon – v1.0.1
+
+* Réorganisation manuelle des Controls & Colors via boutons ↑↓
+* Duplication rapide d’un Control ou Color existant
+* Bouton “Release Group” pour effacer tous les items d’un Team sans le supprimer
+* Drive Path Geometry Node 
