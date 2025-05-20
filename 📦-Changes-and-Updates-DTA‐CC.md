@@ -42,4 +42,4 @@ This page lists all the changes, fixes, and new features added to each version o
 
 ---
 
-## 🟡 Coming Soon – v1.1.0
+## 🟡 Coming Soon – v1.0.1
