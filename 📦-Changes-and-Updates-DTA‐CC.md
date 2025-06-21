@@ -2,6 +2,35 @@ This page lists all the changes, fixes, and new features added to each version o
 
 ---
 
+## 🟢 Version 1.0.1 – Item Ergonomics Boost (June 2025)
+
+<details>
+<summary>📝 Click to expand full changelog</summary>
+
+### ✨ New Features
+- Manual reordering of Colors and Controls using ↑ ↓ buttons
+- Quick duplication of any Member (Color or Control)
+- "Release Team" function to instantly remove all Members from a Team without deleting the Team
+- Driver support extended to **Geometry Nodes values** in the Modifier panel (Catch This Wild Property now works)
+
+### 🧩 Interface Refinements
+- Right-click wording changed to **"Catch This Wild Property"** (was "Control")
+- All listed elements now labeled as **Members** for consistency (was "Items")
+- Native Blender icons replaced with **custom DriveDex icons** for better visual integration
+
+### 🎛️ More Features Panel
+- Two new toggles added:
+  - **Duplicate Member**
+  - **Reorder Member**
+
+### 🔧 Technical Notes
+- Fully **backward-compatible** with all .blend files using previous versions
+- No changes required to existing Teams, Controls, or Colors
+
+</details>
+
+---
+
 ## 🟠 Version 1.0.0 – First Release (April 2025)
 
 <details>
@@ -41,5 +70,3 @@ This page lists all the changes, fixes, and new features added to each version o
 </details>
 
 ---
-
-## 🟡 Coming Soon – new update
