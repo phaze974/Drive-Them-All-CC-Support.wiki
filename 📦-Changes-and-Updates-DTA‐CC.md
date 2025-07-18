@@ -2,7 +2,7 @@ This page lists all the changes, fixes, and new features added to each version o
 
 ---
 
-## 🟢 Version 1.1.0 – Item Ergonomics Boost (June 2025)
+## 🟢 Version 1.1.0 – Item Ergonomics Boost (Soon)
 
 <details>
 <summary>📝 Click to expand full changelog</summary>
