@@ -31,6 +31,18 @@ This page lists all the changes, fixes, and new features added to each version o
 - ✅ **Backward compatibility** fully ensured — previous `.blend` files remain functional
 - 🔁 Any unknown badge is automatically replaced by the **default team badge**
 
+---
+
+## ⚠️ Known Issues (v1.1.0)
+
+> The following issues were known in version 1.1.0 and have been addressed in v1.2.0:
+
+- **🧩 Bug: Unable to drive already-driven Color/Value**  
+  Attempting to add a driver to a property already driven would silently fail or do nothing.
+
+- **🎛️ Bug: Context issues when driving Compositing values**  
+  Driver application could fail or misbehave in the Compositing context due to incorrect evaluation context.
+
 </details>
 
 ---
